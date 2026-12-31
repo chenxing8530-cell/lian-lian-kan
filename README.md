@@ -1,1 +1,3 @@
-# lian-lian-kan
+# 连连看大作战
+
+水果三消闯关小游戏，打开 index.html 即可游玩。
